@@ -19,8 +19,7 @@
   <img alt="Produces OKF v0.1" src="https://img.shields.io/badge/produces-OKF%20v0.1-8A2BE2">
 </p>
 
-> Replace `ahn1305` in the badge URLs (and across this repo) with your
-> GitHub handle once you push.
+> If you fork this repository, update any badge URLs that reference the original owner to point to your fork.
 
 ---
 
