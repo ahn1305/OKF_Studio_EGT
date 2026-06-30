@@ -268,8 +268,3 @@ repo is public on GitHub.</sub>
 
 Open Knowledge Format is an open specification by Google Cloud; the Agent Skills
 format is an open standard originally from Anthropic.
-#   O K F _ S t u d i o 
- 
- #   O K F _ S t u d i o 
- 
- 
