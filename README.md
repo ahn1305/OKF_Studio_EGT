@@ -11,15 +11,13 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
-  <a href="https://github.com/ahn1305/okf-studio/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/ahn1305/okf-studio?style=social"></a>
-  <a href="https://github.com/ahn1305/okf-studio/network/members"><img alt="Forks" src="https://img.shields.io/github/forks/ahn1305/okf-studio?style=social"></a>
-  <a href="https://github.com/ahn1305/okf-studio/issues"><img alt="Issues" src="https://img.shields.io/github/issues/ahn1305/okf-studio"></a>
+  <a href="https://github.com/ahn1305/OKF_Studio_EGT/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/ahn1305/OKF_Studio_EGT?style=social"></a>
+  <a href="https://github.com/ahn1305/OKF_Studio_EGT/network/members"><img alt="Forks" src="https://img.shields.io/github/forks/ahn1305/OKF_Studio_EGT?style=social"></a>
+  <a href="https://github.com/ahn1305/OKF_Studio_EGT/issues"><img alt="Issues" src="https://img.shields.io/github/issues/ahn1305/OKF_Studio_EGT"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"></a>
   <img alt="Python 3.9+" src="https://img.shields.io/badge/python-3.9%2B-blue">
   <img alt="Produces OKF v0.1" src="https://img.shields.io/badge/produces-OKF%20v0.1-8A2BE2">
 </p>
-
-> If you fork this repository, update any badge URLs that reference the original owner to point to your fork.
 
 ---
 
@@ -246,16 +244,16 @@ the same files one more time, it did its job.
 If OKF Studio is useful to you, a star helps others find it and tells us to keep
 going.
 
-<a href="https://star-history.com/#ahn1305/okf-studio&Date">
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ahn1305/okf-studio&type=Date" width="70%">
+<a href="https://star-history.com/#ahn1305/OKF_Studio_EGT&Date">
+  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ahn1305/OKF_Studio_EGT&type=Date" width="70%">
 </a>
 
 ## Contributors
 
 Thanks to everyone who has contributed.
 
-<a href="https://github.com/ahn1305/okf-studio/graphs/contributors">
-  <img alt="Contributors" src="https://contrib.rocks/image?repo=ahn1305/okf-studio">
+<a href="https://github.com/ahn1305/OKF_Studio_EGT/graphs/contributors">
+  <img alt="Contributors" src="https://contrib.rocks/image?repo=ahn1305/OKF_Studio_EGT">
 </a>
 
 <sub>Star count, history, and contributor avatars populate automatically once the
