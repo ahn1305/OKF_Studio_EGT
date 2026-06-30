@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  validate:
+    name: Validate skill + demo bundle
+    runs-on: ubuntu-latest
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile all scripts
+        run: python -m py_compile okf-studio/scripts/*.py
+
+      - name: OKF v0.1 conformance (demo bundle)
+        run: python okf-studio/scripts/validate_okf.py examples/demo-kb --strict
+
+      - name: Cross-link check (demo bundle)
+        run: python okf-studio/scripts/link_check.py examples/demo-kb --strict
+
+      - name: Indexes are current (demo bundle)
+        run: python okf-studio/scripts/build_index.py examples/demo-kb

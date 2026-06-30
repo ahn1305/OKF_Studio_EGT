@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question / Discussion
+    url: https://github.com/ahn1305/okf-studio/discussions
+    about: Ask questions and share ideas in Discussions.
+  - name: Open Knowledge Format (OKF) spec
+    url: https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/main/okf/SPEC.md
+    about: The authoritative OKF v0.1 specification.
