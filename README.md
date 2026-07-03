@@ -91,6 +91,8 @@ That's the whole idea. The rest of this README is how to use it.
   reads markdown is a *consumer* (an LLM, a search index, the bundled HTML graph
   viewer). The format is the contract.
 
+  <a href="https://www.producthunt.com/products/github-429?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-okf-studio" target="_blank" rel="noopener noreferrer"><img alt="OKF Studio - Transform Enterprise Knowledge into Portable OKF Assets Fast | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1186827&amp;theme=light&amp;t=1783093445429"></a>
+
 ## What's in the box
 
 ```
