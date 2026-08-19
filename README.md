@@ -17,6 +17,7 @@
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg"></a>
   <img alt="Python 3.9+" src="https://img.shields.io/badge/python-3.9%2B-blue">
   <img alt="Produces OKF v0.1" src="https://img.shields.io/badge/produces-OKF%20v0.1-8A2BE2">
+  <a href="https://bundledex.net"><img alt="OKF BundleDex" src="https://bundledex.net/static-badge.svg"></a>
 </p>
 
 ---
